@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS currency;
+
+CREATE TABLE currency (
+    code VARCHAR(10) PRIMARY KEY,
+    name VARCHAR(50) NOT NULL
+);
